@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Chiko Road Bridge</string>
+
+    <string name="splash_title">CHIKO ROAD BRIDGE</string>
+    <string name="splash_subtitle">KEEPER OF THE NIGHT CROSSING</string>
+    <string name="loading">LOADING</string>
+    <string name="logo_desc">Chiko Road Bridge emblem</string>
+
+    <string name="menu_title">CHIKO ROAD BRIDGE</string>
+    <string name="menu_tagline">ROUTE THE FLOW · MATCH THE BARNS</string>
+    <string name="menu_hint">TAP BRIDGES TO STEER THE CARTS</string>
+    <string name="menu_next_scheme">SCHEME %1$d · %2$s</string>
+    <string name="play">PLAY</string>
+    <string name="levels">LEVELS</string>
+    <string name="tutorial">TUTORIAL</string>
+    <string name="settings">SETTINGS</string>
+    <string name="menu">MENU</string>
+    <string name="new_tag">NEW</string>
+
+    <string name="stat_best_flow">BEST FLOW</string>
+    <string name="stat_schemes_cleared">SCHEMES CLEARED</string>
+    <string name="stat_switches">SWITCHES</string>
+    <string name="stat_wrecks">WRECKS</string>
+    <string name="stat_safe">SAFE</string>
+    <string name="stat_safe_carts">SAFE CARTS</string>
+    <string name="stat_switches_left">SWITCHES LEFT</string>
+    <string name="stat_flow_points">FLOW POINTS</string>
+
+    <string name="roll">ROLL</string>
+    <string name="scout">SCOUT</string>
+    <string name="halt">HALT</string>
+    <string name="scout_badge">x%1$d</string>
+    <string name="game_hint">TAP A BRIDGE TO RAISE OR LOWER IT · ROLL RELEASES THE FLOW</string>
+    <string name="status_running">FLOW RUNNING</string>
+    <string name="status_wreck">WRECK ON LANE %1$d</string>
+    <string name="status_clean">CLEAN FLOW +1 SWITCH</string>
+    <string name="status_held">FLOW HELD</string>
+    <string name="scheme_counter">SCHEME %1$d OF %2$d</string>
+    <string name="home_desc">Back to menu</string>
+    <string name="pause_desc">Hold the flow</string>
+    <string name="board_desc">Bridge yard board</string>
+    <string name="barn_desc">Delivery barn</string>
+    <string name="cart_desc">Freight cart</string>
+
+    <string name="ratio">%1$d/%2$d</string>
+
+    <string name="verdict_secured">FLOW SECURED</string>
+    <string name="verdict_wrecks">THREE WRECKS</string>
+    <string name="verdict_switches">OUT OF SWITCHES</string>
+    <string name="verdict_broken">FLOW BROKEN</string>
+    <string name="sub_carts_home">%1$d OF %2$d CARTS HOME</string>
+    <string name="sub_lane_down">LANE %1$d WENT DOWN</string>
+    <string name="sub_levers_dry">THE LEVERS RAN DRY</string>
+    <string name="new_best">NEW BEST FLOW</string>
+    <string name="play_again">PLAY AGAIN</string>
+    <string name="next_scheme">NEXT SCHEME</string>
+    <string name="star_glyph">★</string>
+    <string name="stars_state">%1$d OF %2$d STARS</string>
+
+    <string name="schemes_title">SCHEMES</string>
+    <string name="stars_counter">%1$d/%2$d STARS</string>
+    <string name="scheme_flow">%1$d CARTS · %2$d COLOURS</string>
+    <string name="locked_hint">CLEAR SCHEME %1$d TO OPEN</string>
+    <string name="not_run_yet">NOT RUN YET</string>
+    <string name="locked_state">LOCKED</string>
+    <string name="unlocked_state">OPEN</string>
+    <string name="tier_easy">EASY</string>
+    <string name="tier_steady">STEADY</string>
+    <string name="tier_hard">HARD</string>
+    <string name="scheme_1">SHALLOW CREEK</string>
+    <string name="scheme_2">MILL LANE</string>
+    <string name="scheme_3">TWO BARNS</string>
+    <string name="scheme_4">RIVER FORK</string>
+    <string name="scheme_5">NIGHT FREIGHT</string>
+    <string name="scheme_6">CROSSWIND</string>
+    <string name="scheme_7">GRAND DELTA</string>
+    <string name="scheme_8">KEEPERS TRIAL</string>
+    <string name="scheme_index">%1$d</string>
+
+    <string name="tutorial_title">HOW THE YARD WORKS</string>
+    <string name="tut_1_title">LOWERED SPANS GO STRAIGHT</string>
+    <string name="tut_1_body">A lowered plank keeps the cart in its lane. Press ROLL and watch it reach the barn below.</string>
+    <string name="tut_2_title">RAISE A SPAN TO KICK A LANE</string>
+    <string name="tut_2_body">Tap the span to raise it. A raised plank kicks the next cart one lane sideways.</string>
+    <string name="tut_2_lock">TAP THE SPAN TO CONTINUE</string>
+    <string name="tut_3_title">NEVER THROW A LEVER UNDER A CART</string>
+    <string name="tut_3_body">Flipping a span while a cart stands on it wrecks that cart. THREE WRECKS end the round.</string>
+    <string name="tut_colours">EVERY CART MUST REACH THE BARN OF ITS OWN COLOUR</string>
+    <string name="next">NEXT</string>
+    <string name="done">DONE</string>
+    <string name="step_counter">STEP %1$d OF %2$d</string>
+
+    <string name="settings_title">SETTINGS</string>
+    <string name="flow_speed">FLOW SPEED</string>
+    <string name="speed_calm">CALM</string>
+    <string name="speed_standard">STANDARD</string>
+    <string name="speed_rush">RUSH</string>
+    <string name="speed_note">RUSH PAYS 25 PERCENT MORE FLOW POINTS</string>
+    <string name="route_markers">ROUTE MARKERS</string>
+    <string name="markers_note">MARKERS OFF PAYS 150 EXTRA FLOW POINTS</string>
+    <string name="markers_on">ON</string>
+    <string name="markers_off">OFF</string>
+    <string name="reset_progress">RESET PROGRESS</string>
+    <string name="confirm_reset">CONFIRM RESET</string>
+    <string name="progress_cleared">PROGRESS CLEARED</string>
+    <string name="disclaimer">FOR ENTERTAINMENT ONLY · NO WAGERS, NO PRIZES</string>
+
+    <string name="pause_title">FLOW HELD</string>
+    <string name="pause_line">%1$d SWITCHES LEFT · %2$d WRECKS</string>
+    <string name="resume">RESUME</string>
+    <string name="restart">RESTART</string>
+</resources>
